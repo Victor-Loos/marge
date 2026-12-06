@@ -1,0 +1,9 @@
+{
+  "id": "marge",
+  "name": "Marge",
+  "author": "Marge contributors",
+  "version": "0.1.0",
+  "minAppVersion": "1.8.0",
+  "description": "Corrigez et reformulez vos notes avec une IA compatible OpenAI, avec vérification des changements ou application automatique.",
+  "isDesktopOnly": false
+}

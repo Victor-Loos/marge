@@ -1,0 +1,1 @@
+export { buildStyleInstructions } from "./instructions";
